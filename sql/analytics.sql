@@ -1,4 +1,4 @@
--- Executive Sales Dashboard
+-- Executive Sales Analysis
 -- SQL Business Analysis
 -- Dataset: Superstore
 
