@@ -1,15 +1,27 @@
-# Executive-sales-dashboard
+# Executive Sales Analysis
 
-A portfolio project where I analyze sales data using SQL, Python, Excel, and Tableau to build an executive-level business dashboard.
+A data analytics portfolio project focused on exploring sales performance, identifying business trends, and generating actionable insights using SQL and Python.
 
-## Project Status
+## Project Overview
 
-🚧 In Progress
+This project analyses the Superstore sales dataset to understand sales, profitability, product performance, and regional business trends.
 
-## Tools
+## Tools & Technologies
 
-- SQL
-- Python (Pandas)
-- Excel
-- Tableau
-- Git & GitHub
+- **SQL:** Google BigQuery
+- **Python:** Pandas
+- **Version Control:** Git & GitHub
+
+## Project Structure
+
+- `dataset/` – Dataset used for the analysis
+- `sql/` – SQL queries and business analysis
+- `python/` – Python-based data exploration and analysis
+
+## Key Focus Areas
+
+- Sales and profit analysis
+- Product and category performance
+- Regional sales trends
+- Business performance insights
+
